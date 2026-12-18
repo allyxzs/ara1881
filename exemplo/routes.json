@@ -1,0 +1,85 @@
+{
+  "capacity": 48,
+  "stops": [
+    {
+      "route": "A",
+      "stop": "Elm Corner",
+      "students": 12,
+      "km": 2.1,
+      "pickup": "06:50",
+      "crossing": true,
+      "shelter": true,
+      "lighting": 4
+    },
+    {
+      "route": "A",
+      "stop": "Pine Avenue",
+      "students": 18,
+      "km": 3.4,
+      "pickup": "06:38",
+      "crossing": true,
+      "shelter": false,
+      "lighting": 3
+    },
+    {
+      "route": "A",
+      "stop": "Oak Lane",
+      "students": 14,
+      "km": 4.8,
+      "pickup": "06:26",
+      "crossing": false,
+      "shelter": false,
+      "lighting": 2
+    },
+    {
+      "route": "B",
+      "stop": "Harbor Road",
+      "students": 20,
+      "km": 5.6,
+      "pickup": "06:20",
+      "crossing": true,
+      "shelter": true,
+      "lighting": 5
+    },
+    {
+      "route": "B",
+      "stop": "School Gate West",
+      "students": 16,
+      "km": 1.2,
+      "pickup": "07:02",
+      "crossing": true,
+      "shelter": true,
+      "lighting": 5
+    },
+    {
+      "route": "B",
+      "stop": "Cedar Court",
+      "students": 15,
+      "km": 3.9,
+      "pickup": "06:34",
+      "crossing": false,
+      "shelter": true,
+      "lighting": 3
+    },
+    {
+      "route": "C",
+      "stop": "Meadow End",
+      "students": 9,
+      "km": 6.2,
+      "pickup": "06:15",
+      "crossing": true,
+      "shelter": false,
+      "lighting": 4
+    },
+    {
+      "route": "C",
+      "stop": "Birch Row",
+      "students": 11,
+      "km": 4.1,
+      "pickup": "06:31",
+      "crossing": true,
+      "shelter": true,
+      "lighting": 4
+    }
+  ]
+}
